@@ -2,6 +2,8 @@
 
 Run a multi-turn chatbot on your computer or call the same Python function from an existing application. This project grew from my 2025 desktop chatbot. The original ran Transformers locally. This edition adds an Ollama HTTP client and keeps a separate conversation for each caller.
 
+To search local notes offline and get exact file and line citations, use the [offline retrieval kit](https://cjimenz.github.io/CJIMENZ/kits/#retrieval-recipes). To trace a streamed request with this client, follow the [Module 09 exercise](https://github.com/CJIMENZ/ai-coffee-shop-course/blob/main/labs.md#module-09) or find another task in the [agent guide](https://github.com/CJIMENZ/CJIMENZ/blob/main/AGENTS.md).
+
 ## Verify offline
 
 From the project directory, run the following with Python 3.10 or later.
